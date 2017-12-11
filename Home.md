@@ -1,0 +1,1 @@
+Velkommen til Better Fessor Wiki'en.
