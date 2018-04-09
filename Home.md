@@ -1,1 +1,1 @@
-Velkommen til Better Fessor Wiki'en.
+Velkommen til fessorBot Wiki'en.
