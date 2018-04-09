@@ -1,5 +1,5 @@
 # FessorBot
-Fessor Bot løser automatisk 'Gang med 0' opgaver for at skaffe xp.
+Fessor Bot løser automatisk 'Gang med 0' opgaver.
 
 # Installation
 1. Installer en userscript manager til din browser, jeg anbefaler tampermonkey:
