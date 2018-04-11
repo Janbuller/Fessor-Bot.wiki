@@ -1,5 +1,6 @@
 # FessorBot
-Fessor Bot løser automatisk 'Gang med 0' opgaver.
+Fessor Bot løser automatisk forskellige opgaver.
+Se listen i bunden for mere.
 
 # Installation
 1. Installer en userscript manager til din browser, jeg anbefaler tampermonkey:
@@ -18,5 +19,9 @@ Fessor Bot løser automatisk 'Gang med 0' opgaver.
 * Log in
 * Ved startsiden, find menuen Træning og vælg Test dig selv
 * Vælg 5 Skarpe
-* Søg på "Gang med 0"
+* Søg på en understøttet opgave
 * Start testen
+
+# Understøttede opgaver
+* "Gang med 0"
+* "Gang med 0 (flere faktorer)"
