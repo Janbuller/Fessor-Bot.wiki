@@ -25,3 +25,4 @@ Se listen i bunden for mere.
 # Understøttede opgaver
 * "Gang med 0"
 * "Gang med 0 (flere faktorer)"
+* "4281 + 346 (4-cifret plus 3-cifret)"
