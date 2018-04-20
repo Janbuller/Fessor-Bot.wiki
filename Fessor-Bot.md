@@ -19,7 +19,7 @@ Se listen i bunden for mere.
 * Log in
 * Ved startsiden, find menuen Træning og vælg Test dig selv
 * Vælg 5 Skarpe
-* Søg på en understøttet opgave
+* Søg efter en understøttet opgave
 * Start testen
 
 # Understøttede opgaver
