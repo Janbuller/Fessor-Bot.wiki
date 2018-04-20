@@ -15,7 +15,7 @@ Se listen i bunden for mere.
 * Tryk på Install
 
 3. Gå til:
-* [Matematikfessor](matematikfessor.dk)
+* [Matematikfessor](https://matematikfessor.dk)
 * Log in
 * Ved startsiden, find menuen Træning og vælg Test dig selv
 * Vælg 5 Skarpe
